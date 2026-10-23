@@ -57,7 +57,7 @@ function SelectedWork() {
       <div className="mx-auto max-w-7xl">
         <Reveal className="mb-12 flex items-end justify-between gap-6">
           <h2 id="selected-work-heading" className="text-3xl font-semibold tracking-tight text-fg md:text-4xl">
-            עבודות נבחרות
+            וגם אתרים שמביאים לקוחות
           </h2>
           <a
             href="/portfolio/"
@@ -90,8 +90,8 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <SelectedWork />
       <Solutions />
+      <SelectedWork />
       <Process />
       <CtaBand />
     </>

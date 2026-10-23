@@ -8,16 +8,16 @@ import { CTA_AUTOMATION, whatsappWith } from "../site";
 // Home-page entry to the second track: automations and custom tools.
 export default function Solutions() {
   return (
-    <section className="px-4 pb-24 sm:px-6 md:pb-20 lg:px-8" aria-labelledby="solutions-heading">
+    <section className="px-4 py-24 sm:px-6 md:py-28 lg:px-8" aria-labelledby="solutions-heading">
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-5">
             <h2 id="solutions-heading" className="text-3xl font-semibold tracking-tight text-fg md:text-4xl">
-              גם מאחורי הקלעים של העסק
+              מה אנחנו פותרים
             </h2>
             <p className="mt-5 max-w-[46ch] text-lg leading-relaxed text-fg-muted">
-              אתר מביא לקוחות. אבל הרבה עסקים מאבדים שעות כל שבוע על עבודה ידנית. אוטומציות וכלים מותאמים מחזירים לכם את
-              הזמן הזה.
+              כל עסק נתקע איפשהו: עבודה ידנית שגוזלת שעות, תוכנה שלא מתאימה, מידע שמפוזר בכמה מקומות. אנחנו בונים אפליקציה,
+              מערכת או אוטומציה שפותרת בדיוק את זה.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
               <a
@@ -34,7 +34,7 @@ export default function Solutions() {
                 href="/automations/"
                 className="group inline-flex items-center justify-center gap-2 px-2 py-3 text-base font-medium text-fg-muted transition-colors hover:text-fg"
               >
-                לכל הפרטים על אוטומציות
+                לכל הפרטים
                 <ArrowLeft size={18} aria-hidden="true" className="transition-transform duration-300 group-hover:-translate-x-1" />
               </a>
             </div>
