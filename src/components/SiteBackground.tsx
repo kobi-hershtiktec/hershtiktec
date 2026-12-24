@@ -12,6 +12,9 @@ export default function SiteBackground() {
   useEffect(() => {
     const v = ref.current;
     if (!v) return;
+    // React never writes the muted attribute to HTML, so a hydrated prerendered video is unmuted
+    // and browsers block its autoplay. Set it before playing.
+    v.muted = true;
     const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
     if (reduce || saveData) {
       v.pause();
