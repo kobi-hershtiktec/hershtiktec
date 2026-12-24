@@ -22,7 +22,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-line px-4 pb-10 pt-16 text-sm sm:px-6 lg:px-8" id="global-site-footer">
+    <footer className="relative z-[1] border-t border-line px-4 pb-10 pt-16 text-sm sm:px-6 lg:px-8" id="global-site-footer">
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-5">

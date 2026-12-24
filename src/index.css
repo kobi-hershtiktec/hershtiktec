@@ -93,6 +93,16 @@ body::after {
   display: none;
 }
 
+/* Site-wide background video (SiteBackground.tsx): texture, never competing with content */
+.site-bg video {
+  opacity: 0.32;
+}
+[data-theme="light"] .site-bg video {
+  /* Black liquid metal becomes soft silver on the light theme */
+  filter: invert(1) grayscale(1) contrast(0.9);
+  opacity: 0.22;
+}
+
 h1,
 h2,
 h3,

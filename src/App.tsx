@@ -16,6 +16,7 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import AccessibilityToolbar from "./components/AccessibilityToolbar";
 import CookieNotice from "./components/CookieNotice";
+import SiteBackground from "./components/SiteBackground";
 import AccessibilityStatement from "./components/AccessibilityStatement";
 import PrivacyPolicy from "./components/PrivacyPolicy";
 import CaseFruit from "./components/CaseFruit";
@@ -113,6 +114,7 @@ export default function App() {
 
   return (
     <div className="relative min-h-[100dvh] bg-ink font-sans text-fg" id="app-container">
+      <SiteBackground />
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:absolute focus:right-4 focus:top-4 focus:z-[70] focus:rounded-full focus:bg-accent focus:px-6 focus:py-3 focus:font-semibold focus:text-on-accent"
@@ -122,7 +124,7 @@ export default function App() {
 
       <Navbar activePath={route.path} />
 
-      <main id="main-content" className="relative">
+      <main id="main-content" className="relative z-[1]">
         <AnimatePresence mode="wait">
           <motion.div
             key={route.key}
