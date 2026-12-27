@@ -26,7 +26,7 @@ export default function Hero() {
           className="inline-flex items-center gap-3 rounded-full border border-line-strong bg-ink-2/60 py-1.5 pe-4 ps-1.5 text-sm text-fg-muted backdrop-blur transition-colors hover:text-fg"
         >
           <img src={imgUrl("kobi", 96)} alt="" width={28} height={28} className="h-7 w-7 rounded-full object-cover" />
-          פתרונות טכנולוגיים לעסקים, בהובלת קובי הרשטיק
+          אפליקציות ומערכות לעסקים, בהובלת קובי הרשטיק
         </motion.a>
 
         <motion.h1
@@ -39,7 +39,7 @@ export default function Hero() {
         </motion.h1>
 
         <motion.p {...rise(0.16)} className="mt-6 max-w-[52ch] text-lg leading-relaxed text-fg-muted md:text-xl">
-          אפליקציות, מערכות ואתרים שנבנים בדיוק לאיך שהעסק שלכם עובד. מספרים לנו מה לא עובד, ואנחנו בונים את הפתרון.
+          אפליקציות ומערכות שנבנות בדיוק לפי הדרך שבה העסק שלכם עובד. מספרים לנו מה לא עובד, ואנחנו בונים את הפתרון.
         </motion.p>
 
         <motion.div {...rise(0.24)} className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">

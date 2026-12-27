@@ -25,7 +25,7 @@ export default function Solutions() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-accent px-7 py-4 text-base font-semibold text-on-accent transition-[transform,background-color] duration-300 ease-out-expo hover:bg-accent-strong active:scale-[0.98]"
-                aria-label={`${CTA_AUTOMATION}: שיחה על אוטומציה לעסק בוואטסאפ (נפתח בחלון חדש)`}
+                aria-label={`${CTA_AUTOMATION}: שיחה על מערכת לעסק בוואטסאפ (נפתח בחלון חדש)`}
               >
                 <WhatsappLogo size={24} weight="bold" aria-hidden="true" />
                 {CTA_AUTOMATION}

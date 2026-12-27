@@ -3,6 +3,7 @@ import { motion, AnimatePresence, useReducedMotion } from "motion/react";
 import { ArrowUpLeft } from "@phosphor-icons/react";
 import PageHeader from "./PageHeader";
 import CtaBand from "./CtaBand";
+import CaseStudy from "./CaseStudy";
 import { Project } from "../types";
 import projectsData from "../projects.json";
 import { CATEGORY_NAMES, EASE } from "../site";
@@ -31,9 +32,19 @@ export default function Portfolio() {
           <PageHeader
             id="portfolio-heading"
             title="תיק עבודות"
-            intro="אתרים שבנינו לעסקים אמיתיים. כל אחד נבדק בנייד, בנגישות ובמהירות לפני שעלה לאוויר."
-          >
-            <div className="mt-10 flex flex-wrap gap-2" role="tablist" aria-label="סינון פרויקטים לפי קטגוריה" id="portfolio-filters">
+            intro="מערכות ואתרים שבנינו. כל אחד נבנה לפי מה שהעסק היה צריך."
+          />
+
+          <h2 id="portfolio-systems" className="mb-8 mt-14 text-3xl font-semibold tracking-tight text-fg md:text-4xl">
+            אפליקציות ומערכות
+          </h2>
+          <CaseStudy />
+
+          <div className="mt-20 md:mt-28">
+            <h2 id="portfolio-sites" className="text-3xl font-semibold tracking-tight text-fg md:text-4xl">
+              אתרים
+            </h2>
+            <div className="mt-6 flex flex-wrap gap-2" role="tablist" aria-label="סינון פרויקטים לפי קטגוריה" id="portfolio-filters">
               {available.map((category) => {
                 const active = selectedCategory === category.id;
                 return (
@@ -53,7 +64,7 @@ export default function Portfolio() {
                 );
               })}
             </div>
-          </PageHeader>
+          </div>
 
           <motion.div layout={!reduce} className="mt-14 grid gap-x-8 gap-y-16 md:grid-cols-2" id="portfolio-grid">
             <AnimatePresence mode="popLayout">
@@ -87,21 +98,21 @@ export default function Portfolio() {
                           width={1440}
                           height={900}
                           alt={`צילום מסך של האתר ${project.title}`}
-                          loading={featured ? "eager" : "lazy"}
+                          loading="lazy"
                           className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-700 ease-out-expo group-hover:scale-[1.03]"
                         />
                       </div>
 
                       <div className={`mt-6 grid gap-3 ${featured ? "md:grid-cols-12 md:gap-10" : ""}`}>
                         <div className={featured ? "md:col-span-4" : ""}>
-                          <h2 className="flex items-center gap-2 text-xl font-semibold text-fg md:text-2xl">
+                          <h3 className="flex items-center gap-2 text-xl font-semibold text-fg md:text-2xl">
                             {project.title}
                             <ArrowUpLeft
                               size={20}
                               aria-hidden="true"
                               className="text-fg-subtle transition-all duration-300 ease-out-expo group-hover:-translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-accent"
                             />
-                          </h2>
+                          </h3>
                           <p className="mt-1 text-sm text-fg-muted">{CATEGORY_NAMES[project.category]}</p>
                         </div>
                         <div className={featured ? "md:col-span-8" : ""}>

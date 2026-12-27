@@ -29,19 +29,6 @@ const websiteServices: Service[] = [
     ],
   },
   {
-    id: "ai-hybrid-dev",
-    icon: Cpu,
-    title: "פיתוח היברידי עם AI",
-    description:
-      "כלי AI מאיצים את כתיבת הקוד. התכנון, העיצוב והבקרה נשארים בידיים של מפתח אנושי.",
-    features: [
-      "ארכיטקטורת קוד נקייה ובטוחה",
-      "זמני אספקה קצרים משמעותית מסוכנות רגילה",
-      "פתרונות מותאמים לתהליכים של העסק",
-      "החיסכון בזמן עובר אליכם במחיר",
-    ],
-  },
-  {
     id: "accessibility-perf",
     icon: Wheelchair,
     title: "נגישות ומהירות",
@@ -58,6 +45,19 @@ const websiteServices: Service[] = [
 
 export const timeServices: Service[] = [
   {
+    id: "custom-tools",
+    icon: Wrench,
+    title: "אפליקציות ומערכות מותאמות",
+    description:
+      "מערכת אחת שמחליפה את האקסלים, הדפים וההודעות. נבנית בדיוק לפי הדרך שבה אתם עובדים, לנייד ולמחשב.",
+    features: [
+      "ממשק בעברית, פשוט לשימוש יומיומי",
+      "עובד בנייד ובמחשב, בלי התקנה",
+      "הנתונים נשארים אצלכם, למשל בגוגל שיטס",
+      "עלות תחזוקה נמוכה, לפעמים אפסית",
+    ],
+  },
+  {
     id: "automations",
     icon: FlowArrow,
     title: "אוטומציות לעסק",
@@ -70,17 +70,21 @@ export const timeServices: Service[] = [
       "דוחות וסיכומים שמגיעים אליכם בזמן קבוע",
     ],
   },
+];
+
+const systemServices: Service[] = [
+  ...timeServices,
   {
-    id: "custom-tools",
-    icon: Wrench,
-    title: "כלים ואפליקציות מותאמים",
+    id: "ai-hybrid-dev",
+    icon: Cpu,
+    title: "פיתוח היברידי עם AI",
     description:
-      "כשאין בשוק תוכנה שמתאימה בדיוק, בונים אחת. מערכת פשוטה שעובדת כמו שאתם עובדים, מהנייד ומהמחשב.",
+      "כלי AI מאיצים את כתיבת הקוד. התכנון, העיצוב והבקרה נשארים בידיים של מפתח אנושי.",
     features: [
-      "ממשק בעברית, פשוט לשימוש יומיומי",
-      "עובד בנייד ובמחשב, בלי התקנה",
-      "הנתונים נשארים אצלכם, למשל בגוגל שיטס",
-      "עלות תחזוקה נמוכה, לפעמים אפסית",
+      "ארכיטקטורת קוד נקייה ובטוחה",
+      "זמני אספקה קצרים משמעותית מסוכנות רגילה",
+      "פתרונות מותאמים לתהליכים של העסק",
+      "החיסכון בזמן עובר אליכם במחיר",
     ],
   },
 ];
@@ -133,39 +137,39 @@ export default function Services() {
           <PageHeader
             id="services-heading"
             title="מה אנחנו בונים"
-            intro="שני דברים שכל עסק קטן צריך: אתר שמביא לקוחות, ופתרונות שחוסכים לכם זמן."
+            intro="אפליקציות, מערכות ואוטומציות שנבנות סביב העסק שלכם. וכשצריך, גם האתר שמביא אליו לקוחות."
           />
-
-          <section className="mt-20 md:mt-28" aria-labelledby="group-websites">
-            <GroupHeading
-              id="group-websites"
-              title="אתרים שמביאים לקוחות"
-              sub="אתר שנראה טוב, נטען מהר ונגיש לכל אחד, כחוק."
-            />
-            {websiteServices.map((s, i) => (
-              <ServiceRow key={s.id} service={s} index={i} />
-            ))}
-            <WorkExamples />
-          </section>
 
           <section className="mt-20 md:mt-28" aria-labelledby="group-time">
             <GroupHeading
               id="group-time"
-              title="פתרונות שחוסכים זמן"
+              title="מערכות שעובדות בשבילכם"
               sub="לא בטוחים מה אתם צריכים? ספרו לי מה גוזל לכם הכי הרבה זמן, ונמצא יחד את הפתרון."
             />
-            {timeServices.map((s, i) => (
+            {systemServices.map((s, i) => (
               <ServiceRow key={s.id} service={s} index={i} />
             ))}
             <Reveal className="border-t border-line py-10">
               <a href="/automations/" className="group inline-flex items-center gap-2 text-lg font-medium text-accent transition-colors hover:text-accent-strong">
-                לכל הפרטים על אוטומציות וכלים מותאמים
+                לכל הפרטים על אפליקציות, מערכות ואוטומציות
                 <ArrowLeft size={20} aria-hidden="true" className="transition-transform duration-300 group-hover:-translate-x-1" />
               </a>
             </Reveal>
             <div className="mt-2">
               <CaseStudy />
             </div>
+          </section>
+
+          <section className="mt-20 md:mt-28" aria-labelledby="group-websites">
+            <GroupHeading
+              id="group-websites"
+              title="וגם אתרים שמביאים לקוחות"
+              sub="אתר שנראה טוב, נטען מהר ונגיש לכל אחד, כחוק."
+            />
+            {websiteServices.map((s, i) => (
+              <ServiceRow key={s.id} service={s} index={i} />
+            ))}
+            <WorkExamples />
           </section>
         </div>
       </section>

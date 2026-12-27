@@ -17,7 +17,7 @@ export default function Contact() {
         <div className="lg:col-span-6">
           <PageHeader
             id="contact-heading"
-            title="בואו נדבר על האתר שלכם"
+            title="בואו נדבר על מה שנתקע"
             intro="מענה אישי ומהיר, בלי בוטים. בחרו את הדרך הנוחה לכם: וואטסאפ, טלפון, אימייל או השארת הודעה."
           >
             <a

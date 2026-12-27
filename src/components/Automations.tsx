@@ -13,7 +13,7 @@ const steps = [
   { title: "מספרים מה גוזל זמן", body: "שיחה קצרה על העבודה הידנית שחוזרת על עצמה בעסק. לא צריך לדעת מה הפתרון, רק מה מעצבן." },
   { title: "ממפים את התהליך", body: "מבינים מאיפה המידע מגיע, לאן הוא צריך להגיע ומה קורה באמצע. תקבלו הצעה ומחיר קבוע." },
   { title: "בונים ובודקים", body: "הפתרון נבנה ונבדק על נתונים אמיתיים שלכם, עד שהתוצאה מדויקת." },
-  { title: "מטמיעים ומלווים", body: "מראים לכם איך עובדים עם זה, ונשארים זמינים לשאלות ולשיפורים." },
+  { title: "מטמיעים ומלווים", body: "מראים לצוות איך עובדים עם זה, ונשארים זמינים לשאלות ולשיפורים." },
 ];
 
 const questions = [
@@ -38,15 +38,15 @@ export default function Automations() {
         <div className="mx-auto max-w-7xl">
           <PageHeader
             id="automations-heading"
-            title="אוטומציות וכלים מותאמים לעסקים קטנים"
-            intro="עבודה שחוזרת על עצמה כל יום? אפשר לתת למחשב לעשות אותה. אנחנו מחברים בין הכלים שכבר יש לכם, ובונים כלי חדש כשצריך."
+            title="אפליקציות ומערכות מותאמות לעסק"
+            intro="התוכנה צריכה להתאים לעסק, ולא העסק לתוכנה. אנחנו בונים מערכת שמתאימה לדרך שבה אתם עובדים, ומחברים אותה לכלים שכבר יש לכם."
           >
             <a
               href={whatsappWith(solutionsWhatsappText)}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-10 inline-flex items-center justify-center gap-2.5 rounded-full bg-accent px-7 py-4 text-center text-base font-semibold leading-snug text-on-accent transition-[transform,background-color] duration-300 ease-out-expo hover:bg-accent-strong active:scale-[0.98]"
-              aria-label={`${CTA_AUTOMATION}: שיחה על אוטומציה לעסק בוואטסאפ (נפתח בחלון חדש)`}
+              aria-label={`${CTA_AUTOMATION}: שיחה על מערכת לעסק בוואטסאפ (נפתח בחלון חדש)`}
             >
               <WhatsappLogo size={24} weight="bold" aria-hidden="true" className="shrink-0" />
               {CTA_AUTOMATION}
@@ -56,7 +56,7 @@ export default function Automations() {
           <section className="mt-20 md:mt-28" aria-labelledby="auto-examples">
             <Reveal>
               <h2 id="auto-examples" className="text-3xl font-semibold tracking-tight text-fg md:text-4xl">
-                מה אפשר להפוך לאוטומטי
+                מה אפשר לפתור
               </h2>
             </Reveal>
             <ul className="mt-10 grid gap-x-10 sm:grid-cols-2">

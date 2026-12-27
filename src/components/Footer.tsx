@@ -6,7 +6,7 @@ import { analyticsEnabled, resetConsent } from "../analytics";
 const siteLinks = [
   { name: "ראשי", href: "/" },
   { name: "שירותים", href: "/services/" },
-  { name: "אוטומציות", href: "/automations/" },
+  { name: "אפליקציות ומערכות", href: "/automations/" },
   { name: "תיק עבודות", href: "/portfolio/" },
   { name: "מי אנחנו", href: "/about/" },
   { name: "שאלות ותשובות", href: "/faq/" },
@@ -28,7 +28,7 @@ export default function Footer() {
           <div className="md:col-span-5">
             <Logo />
             <p className="mt-5 max-w-[38ch] leading-relaxed text-fg-muted">
-              סטודיו בוטיק לאתרים, אוטומציות וכלים דיגיטליים לעסקים קטנים ובינוניים. תוצרת כחול-לבן.
+              סטודיו בוטיק לאפליקציות, מערכות ואוטומציות לעסקים קטנים ובינוניים. תוצרת כחול-לבן.
             </p>
           </div>
 

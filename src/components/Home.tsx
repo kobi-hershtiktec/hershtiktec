@@ -91,8 +91,8 @@ export default function Home() {
     <>
       <Hero />
       <Solutions />
-      <SelectedWork />
       <Process />
+      <SelectedWork />
       <CtaBand />
     </>
   );

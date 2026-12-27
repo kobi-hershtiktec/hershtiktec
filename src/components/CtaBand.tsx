@@ -13,10 +13,10 @@ export default function CtaBand() {
         <div className="relative grid w-full items-center gap-12 md:grid-cols-12">
           <div className="md:col-span-7">
             <h2 id="cta-band-heading" className="text-3xl font-semibold leading-[1.12] tracking-tight text-fg md:text-6xl">
-              יש לכם עסק שמגיע לו אתר טוב יותר?
+              לעסק שלכם מגיעה מערכת טובה יותר.
             </h2>
             <p className="mt-6 max-w-[48ch] text-base leading-relaxed text-fg-muted md:text-lg">
-              ספרו לי על העסק בשיחה קצרה. תקבלו כיוון ברור, לוח זמנים והצעת מחיר קבועה.
+              ספרו לי בשיחה קצרה איך העסק עובד היום ומה נתקע. תקבלו כיוון ברור, לוח זמנים והצעת מחיר קבועה.
             </p>
             <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-8">
               <a
