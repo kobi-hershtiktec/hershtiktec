@@ -116,7 +116,7 @@ export default function App() {
 
   return (
     <div className="relative min-h-[100dvh] bg-ink font-sans text-fg" id="app-container">
-      <SiteBackground />
+      <SiteBackground page={route.key} />
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:absolute focus:right-4 focus:top-4 focus:z-[70] focus:rounded-full focus:bg-accent focus:px-6 focus:py-3 focus:font-semibold focus:text-on-accent"

@@ -5,7 +5,8 @@ import { useReducedMotion } from "motion/react";
 // public/media/hero-bg.*. Kept subtle by the .site-bg rules in index.css (inverted to silver in light mode).
 // The <video> is prerendered without a source; the effect picks the file (phone vs desktop) and
 // skips it for reduced motion or data saver, so hydration always matches.
-export default function SiteBackground() {
+// On the home page it waits until the 3D opening (#home) has scrolled away, so the two never run together.
+export default function SiteBackground({ page }: { page: string }) {
   const ref = useRef<HTMLVideoElement>(null);
   const reduce = useReducedMotion();
 
@@ -23,9 +24,28 @@ export default function SiteBackground() {
     }
     const wide = window.matchMedia("(min-width: 768px)").matches;
     const canWebm = v.canPlayType('video/webm; codecs="vp9"') !== "";
-    v.src = wide ? (canWebm ? "/media/hero-bg.webm" : "/media/hero-bg.mp4") : "/media/hero-bg-mobile.mp4";
-    v.play().catch(() => {});
-  }, [reduce]);
+    const file = wide ? (canWebm ? "/media/hero-bg.webm" : "/media/hero-bg.mp4") : "/media/hero-bg-mobile.mp4";
+    // The page swaps after a short fade, so ask whether this route has the opening, then watch the track end.
+    if (page !== "home") {
+      if (!v.src) v.src = file;
+      v.play().catch(() => {});
+      return;
+    }
+    let playing = false;
+    const check = () => {
+      const hero = document.getElementById("home");
+      const covered = !hero || hero.getBoundingClientRect().bottom > window.innerHeight;
+      if (covered === !playing) return;
+      playing = !covered;
+      if (covered) return v.pause();
+      if (!v.src) v.src = file;
+      v.play().catch(() => {});
+    };
+    v.pause();
+    check();
+    window.addEventListener("scroll", check, { passive: true });
+    return () => window.removeEventListener("scroll", check);
+  }, [reduce, page]);
 
   return (
     <div aria-hidden="true" className="site-bg pointer-events-none fixed inset-0 z-0 overflow-hidden">
@@ -35,7 +55,6 @@ export default function SiteBackground() {
         muted
         loop
         playsInline
-        autoPlay
         preload="none"
         poster="/media/hero-bg.webp"
       />
