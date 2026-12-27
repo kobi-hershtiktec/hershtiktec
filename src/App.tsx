@@ -20,6 +20,7 @@ import SiteBackground from "./components/SiteBackground";
 import AccessibilityStatement from "./components/AccessibilityStatement";
 import PrivacyPolicy from "./components/PrivacyPolicy";
 import CaseFruit from "./components/CaseFruit";
+import CaseMaintenance from "./components/CaseMaintenance";
 import NotFound from "./components/NotFound";
 import { EASE } from "./site";
 import { LEGACY_HASHES, RouteKey, routeForPath } from "./routes";
@@ -37,6 +38,7 @@ const pages: Record<RouteKey, () => React.ReactElement> = {
   faq: FAQ,
   contact: Contact,
   caseFruit: CaseFruit,
+  caseMaintenance: CaseMaintenance,
   accessibility: AccessibilityStatement,
   privacy: PrivacyPolicy,
   notFound: NotFound,

@@ -4,6 +4,7 @@ import PageHeader from "./PageHeader";
 import Reveal from "./Reveal";
 import CtaBand from "./CtaBand";
 import CaseStudy from "./CaseStudy";
+import { maintenanceStudy } from "../solutions";
 import WorkExamples from "./WorkExamples";
 
 type Service = {
@@ -157,6 +158,9 @@ export default function Services() {
             </Reveal>
             <div className="mt-2">
               <CaseStudy />
+            </div>
+            <div className="mt-8">
+              <CaseStudy compact study={maintenanceStudy} />
             </div>
           </section>
 

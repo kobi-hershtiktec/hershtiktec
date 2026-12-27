@@ -6,7 +6,7 @@ import { solutionIcons } from "./solutionIcons";
 import CaseStudy from "./CaseStudy";
 import CtaBand from "./CtaBand";
 import { ServiceRow, timeServices } from "./Services";
-import { solutionExamples, solutionsWhatsappText } from "../solutions";
+import { maintenanceStudy, solutionExamples, solutionsWhatsappText } from "../solutions";
 import { CTA_AUTOMATION, whatsappWith } from "../site";
 
 const steps = [
@@ -81,6 +81,9 @@ export default function Automations() {
 
           <div className="mt-8">
             <CaseStudy />
+          </div>
+          <div className="mt-8">
+            <CaseStudy compact study={maintenanceStudy} />
           </div>
 
           <section className="mt-24 md:mt-32" aria-labelledby="auto-steps">

@@ -4,6 +4,7 @@ import { ArrowUpLeft } from "@phosphor-icons/react";
 import PageHeader from "./PageHeader";
 import CtaBand from "./CtaBand";
 import CaseStudy from "./CaseStudy";
+import { maintenanceStudy } from "../solutions";
 import { Project } from "../types";
 import projectsData from "../projects.json";
 import { CATEGORY_NAMES, EASE } from "../site";
@@ -39,6 +40,9 @@ export default function Portfolio() {
             אפליקציות ומערכות
           </h2>
           <CaseStudy />
+          <div className="mt-8">
+            <CaseStudy study={maintenanceStudy} />
+          </div>
 
           <div className="mt-20 md:mt-28">
             <h2 id="portfolio-sites" className="text-3xl font-semibold tracking-tight text-fg md:text-4xl">

@@ -15,6 +15,7 @@ export type RouteKey =
   | "faq"
   | "contact"
   | "caseFruit"
+  | "caseMaintenance"
   | "accessibility"
   | "privacy"
   | "notFound";

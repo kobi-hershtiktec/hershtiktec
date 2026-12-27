@@ -10,7 +10,7 @@ import { ImgName, responsive } from "../img";
 // Full case study: delivery-certificate + invoice-analysis system.
 // Screenshots were taken from a local copy of the app running on fictional demo data.
 
-function Shot({ img, sizes, alt, priority = false, host = "fruit-certificates.app", className = "" }: { img: ImgName; sizes: string; alt: string; priority?: boolean; host?: string; className?: string }) {
+export function Shot({ img, sizes, alt, priority = false, host = "fruit-certificates.app", className = "" }: { img: ImgName; sizes: string; alt: string; priority?: boolean; host?: string; className?: string }) {
   return (
     <figure className={`overflow-hidden rounded-2xl border border-line-strong bg-ink-2 shadow-[0_40px_120px_-50px_rgb(0_0_0/0.9)] ${className}`}>
       <div className="flex h-8 items-center justify-center border-b border-line bg-ink-3/80">

@@ -12,6 +12,9 @@ const WIDTHS = {
   "fruit-certificate": [640, 1024, 1600],
   "fruit-invoice": [640, 1024, 1600, 2400],
   "fruit-dashboard-mobile": [320, 520],
+  "maintenance-dashboard": [640, 1024, 1600, 2400],
+  "maintenance-request": [640, 1024, 1600, 2400],
+  "maintenance-mobile": [320, 520],
   kobi: [96, 480, 800],
   mark: [96],
 } as const;

@@ -2,7 +2,7 @@ import React from "react";
 import { ArrowLeft, WhatsappLogo } from "@phosphor-icons/react";
 import Reveal from "./Reveal";
 import CaseStudy from "./CaseStudy";
-import { solutionExamples, solutionsWhatsappText } from "../solutions";
+import { maintenanceStudy, solutionExamples, solutionsWhatsappText } from "../solutions";
 import { CTA_AUTOMATION, whatsappWith } from "../site";
 
 // Home-page entry to the second track: automations and custom tools.
@@ -52,6 +52,9 @@ export default function Solutions() {
 
         <div className="mt-12">
           <CaseStudy compact />
+        </div>
+        <div className="mt-8">
+          <CaseStudy compact study={maintenanceStudy} />
         </div>
       </div>
     </section>

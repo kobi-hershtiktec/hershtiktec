@@ -26,6 +26,9 @@ const jobs = {
   "fruit-certificate": ["work/fruit/certificate.jpg", [640, 1024, 1600]],
   "fruit-invoice": ["work/fruit/invoice.jpg", [640, 1024, 1600, 2400]],
   "fruit-dashboard-mobile": ["work/fruit/dashboard-mobile.jpg", [320, 520]],
+  "maintenance-dashboard": ["work/maintenance/dashboard.jpg", [640, 1024, 1600, 2400]],
+  "maintenance-request": ["work/maintenance/request.jpg", [640, 1024, 1600, 2400]],
+  "maintenance-mobile": ["work/maintenance/mobile.jpg", [320, 520]],
   kobi: ["kobi.png", [96, 480, 800]],
   mark: ["mark.png", [96]],
 };
